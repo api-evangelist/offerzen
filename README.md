@@ -64,5 +64,100 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Offerzen is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/offerzen
+OfferZen is a South African tech talent recruitment platform that connects software developers with companies. It offers hiring services, a marketplace for developers, recruiter tools, contracting options, pricing plans, and resources such as salary calculators, hiring playbooks, and community events. The platform provides product guides, FAQs, and reports on the software developer market in South Africa.
+
+**Areas:** Tech Talent Recruitment · Marketplace · Embedded Recruiter · Contracting · Salary Insights · Community
+
+## Offerzen on APIs.io
+
+Everything profiled for Offerzen is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/offerzen/](https://apis.io/providers/offerzen/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Offerzen Domain Security](https://apis.io/security/offerzen/offerzen-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Offerzen Plans Pricing](https://apis.io/plans/offerzen/offerzen-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.offerzen.com)
+- [Documentation](https://docs.offerzen.com/)
+- [Getting started](https://docs.offerzen.com/en/articles/14133729-how-to-prep-for-screening-or-first-call-interviews)
+- [Pricing](https://www.offerzen.com/hire-developers/pricing)
+- [Sign up](https://www.offerzen.com/candidate/signup)
+- [Blog](https://www.offerzen.com/blog)
+- [Terms of service](https://www.offerzen.com/terms)
+- [Privacy policy](https://www.offerzen.com/privacy)
+- [GitHub](https://github.com/offerzen)
+
+## API Evangelist rating
+
+**Kin Score 27.0** — thin · rubric 0.30.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 17.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/offerzen/](https://apis.io/providers/offerzen/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Offerzen: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/offerzen/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
